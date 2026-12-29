@@ -49,7 +49,16 @@ A dirty preamp and a broken tape machine.
 </tr>
 </table>
 
-Each page has install steps. Next up: [MelodyMKR](https://github.com/thegdyne/melodymkr), a melody maker you play from pads.
+Each page has install steps.
+
+## In the making
+
+<a href="https://github.com/thegdyne/times-of-our-sines"><img src="https://raw.githubusercontent.com/thegdyne/times-of-our-sines/main/docs/images/panel.jpg" alt="The Times of Our Sines panel"></a>
+<br><b><a href="https://github.com/thegdyne/times-of-our-sines">Times of Our Sines</a></b><br>
+A drone instrument you patch like a modular. Tones, a ringing pipe, delay, reverb and drive meet in one 8 x 8 matrix, so anything can feed anything.
+<br><sub>Play the sketch in Chrome. No plugin yet</sub>
+
+Also on the way: [MelodyMKR](https://github.com/thegdyne/melodymkr), a melody maker you play from pads.
 
 ## Hardware
 
